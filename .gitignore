@@ -92,3 +92,16 @@ tokenizer/
 data/
 voice_samples/
 needle-ui.*
+
+# Scope-bot example — local venv and model cache are heavy/regenerable
+examples/scope_bot/.venv/
+examples/scope_bot/hf_cache/
+# Feedback-pipeline runtime artifacts (raw customer logs, mined labels, built bank).
+# The illustrative sample log is kept; real logs and generated artifacts are not.
+examples/scope_bot/logs/*
+!examples/scope_bot/logs/conversations.sample.jsonl
+examples/scope_bot/exemplars.json
+# MLOps automation: per-run registry/channel/observability state + run logs
+examples/scope_bot/.pipeline-ci/
+examples/scope_bot/.pipeline-a5000/
+examples/scope_bot/.pipeline-*.run.log
